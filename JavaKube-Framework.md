@@ -2,7 +2,7 @@ The JavaKube Framework is a Java library that aims to simplify development of Ja
 
 - spinning up a local Kubernetes instances (using MiniKube);
 
-- deploying and managing third party application using either local Kubernetes cluster (managed by the framework) or a remove Kubernetes cluster;
+- deploying and managing third party application using either local Kubernetes cluster (managed by the framework) or a remote Kubernetes cluster;
 
 - a rich library of well-known applications deployable though the framework with standard configuration and standard set of application-agnostic operators;
 
